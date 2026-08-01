@@ -1,0 +1,7 @@
+<resources>
+    <!-- Compose draws the whole UI; this only needs to keep the system chrome out of the way. -->
+    <style name="Theme.Yatzykone" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
