@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.yatzy.solver.SolverTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-07-20T15:56:03.256Z" hostname="myllytin" time="3.537">
+  <properties/>
+  <testcase name="keepingFourOfAKindBeatsBreakingItUp" classname="com.example.yatzy.solver.SolverTest" time="0.004"/>
+  <testcase name="selfPlayAveragesTheExpectedScore" classname="com.example.yatzy.solver.SolverTest" time="0.705"/>
+  <testcase name="expectedScoreMatchesThePublishedOptimum" classname="com.example.yatzy.solver.SolverTest" time="0.0"/>
+  <testcase name="aFinalYatzyIsWrittenIntoTheYatzyBox" classname="com.example.yatzy.solver.SolverTest" time="0.0"/>
+  <testcase name="theBonusIsWorthExactlyFiftyOnAFullScorecard" classname="com.example.yatzy.solver.SolverTest" time="0.0"/>
+  <testcase name="aLoneYatzyCategoryIsWorthItsKnownValue" classname="com.example.yatzy.solver.SolverTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
